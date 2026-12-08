@@ -1,0 +1,33 @@
+{
+  "name": "@ulinzipro/ai-defender-sdk",
+  "version": "1.0.0",
+  "description": "JavaScript/TypeScript SDK for Ulinzipro AI Defender",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts",
+    "test": "vitest run",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": ["ai", "security", "agent", "crawler", "governance"],
+  "author": "Ulinzpro Industries Limited <info@ulinzipro.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ulinzipro/ai-defender-sdks"
+  },
+  "homepage": "https://ai.ulinzipro.com/docs/sdk/javascript",
+  "bugs": "https://github.com/ulinzipro/ai-defender-sdks/issues",
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsup": "^8.3.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
